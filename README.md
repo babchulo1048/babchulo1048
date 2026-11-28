@@ -1,11 +1,11 @@
-# Hey, I'm Eyoel Demis 
+# Hey, I'm Eyoel Demis Tademu 
 
 **Software Engineer | AI & Computer Vision**
 
 ---
 
 ### Skills  
-Python · ML · Computer Vision · Node.js ·  Spring Boot . javascript .  React · Next Js . PostgreSQL
+Python, Machine Learning, Computer Vision, Java, Spring Boot, JavaScript, React, Next.js, Node.js, PostgreSQL
 
 ---
 
